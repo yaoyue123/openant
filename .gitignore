@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.js
+*.d.ts
+*.js.map
+!.pi/
+attack_notes.json
+state.json
+audit.log
+
+# Validation benchmarks - too large, has own .git
+validation-benchmarks/
+
+# Large result logs
+results/*.jsonl
+results/*.log

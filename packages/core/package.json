@@ -1,0 +1,13 @@
+{
+	"name": "@openant/core",
+	"version": "0.1.0",
+	"type": "module",
+	"main": "./src/index.ts",
+	"types": "./src/index.ts",
+	"dependencies": {
+		"@earendil-works/pi-agent-core": "0.75.5",
+		"@earendil-works/pi-ai": "0.75.5",
+		"@earendil-works/pi-coding-agent": "0.75.5",
+		"@sinclair/typebox": "0.34.49"
+	}
+}

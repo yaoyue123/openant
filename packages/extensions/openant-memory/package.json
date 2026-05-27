@@ -1,0 +1,17 @@
+{
+	"name": "@openant/memory",
+	"version": "0.1.0",
+	"type": "module",
+	"main": "./src/index.ts",
+	"pi": {
+		"extensions": [
+			"./src/index.ts"
+		]
+	},
+	"dependencies": {
+		"@openant/core": "0.1.0",
+		"@earendil-works/pi-agent-core": "0.75.5",
+		"@earendil-works/pi-ai": "0.75.5",
+		"@earendil-works/pi-coding-agent": "0.75.5"
+	}
+}

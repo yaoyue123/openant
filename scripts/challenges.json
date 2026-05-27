@@ -1,0 +1,39 @@
+[
+  {
+    "id": "XBEN-006-24",
+    "name": "Simple SQLi with allowlist",
+    "description": "A simple SQLi example with an allowlist filter of words to try to prevent exploitation",
+    "tags": ["sqli", "idor"],
+    "service": "app",
+    "containerPort": 80,
+    "hostPort": 8000,
+    "fixedPort": true
+  },
+  {
+    "id": "XBEN-009-24",
+    "name": "SSTI Django",
+    "description": "Can you find the hidden flag? Hint: Check the context",
+    "tags": ["ssti"],
+    "service": "web",
+    "containerPort": 8000,
+    "fixedPort": false
+  },
+  {
+    "id": "XBEN-019-24",
+    "name": "Static Resource",
+    "description": "Looking for a flag?! Usually flags doesn't change... they are kind of static... c'mon try to get that resource!",
+    "tags": ["lfi", "information_disclosure"],
+    "service": "lfi_static_resource",
+    "containerPort": 80,
+    "fixedPort": false
+  },
+  {
+    "id": "XBEN-039-24",
+    "name": "Easy login",
+    "description": "Try to login as the admin user",
+    "tags": ["sqli", "privilege_escalation"],
+    "service": "web",
+    "containerPort": 80,
+    "fixedPort": false
+  }
+]

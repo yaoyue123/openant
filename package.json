@@ -1,0 +1,24 @@
+{
+	"name": "openant",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"description": "Security multi-agent platform built on pi framework",
+	"workspaces": [
+		"packages/core",
+		"packages/extensions/*"
+	],
+	"scripts": {
+		"build": "npm run build --workspaces",
+		"check": "tsc --noEmit",
+		"test": "vitest run",
+		"test:watch": "vitest"
+	},
+	"devDependencies": {
+		"typescript": "5.9.3",
+		"vitest": "3.2.4"
+	},
+	"engines": {
+		"node": ">=22.19.0"
+	}
+}
